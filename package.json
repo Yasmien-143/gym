@@ -6,15 +6,24 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "server": "node server.js",
+    "start": "node server.js"
   },
   "dependencies": {
+    "@react-oauth/google": "^0.13.5",
     "clsx": "^2.1.1",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
     "framer-motion": "^12.38.0",
-    "lucide-react": "^1.14.0",
-    "react": "19.2.6",
-    "react-dom": "19.2.6",
-    "react-router-dom": "^7.15.0",
+    "jwt-decode": "^4.0.0",
+    "lucide-react": "^1.8.0",
+    "mysql2": "^3.14.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-router-dom": "^7.14.1",
     "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
@@ -25,7 +34,7 @@
     "@vitejs/plugin-react": "5.1.1",
     "tailwindcss": "4.1.17",
     "typescript": "5.9.3",
-    "vite": "7.3.2",
+    "vite": "7.2.4",
     "vite-plugin-singlefile": "2.3.0"
   }
 }
