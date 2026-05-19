@@ -9,7 +9,7 @@ const STORAGE_KEYS = {
 };
 
 const defaultSettings: GymSettings = {
-  address: '123 Fitness Ave, Makati City, Metro Manila, Philippines',
+  address: 'Silago Southern Leyte',
   phone: '+63 (02) 8888-9999',
   email: 'contact@cofit.com',
   operatingHours: 'Mon-Sun: 24/7 Access',
